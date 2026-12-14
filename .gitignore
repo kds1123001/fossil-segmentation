@@ -1,8 +1,11 @@
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
 data/
 checkpoints/
 predictions/
+*.pt
 *.npy
 *.obj
-.DS_Store
